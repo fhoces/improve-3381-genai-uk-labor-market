@@ -1,0 +1,2 @@
+file	address	date	sha256	note
+inputs/full_labelset.tsv	https://raw.githubusercontent.com/openai/GPTs-are-GPTs/main/data/full_labelset.tsv	2026-12-17	094378905e1f3349e50a9a83dc69643a2ef227954d611c8316a46da08cb3d8de	public repository of Eloundou et al.; the file at this address was downloaded again on 2026-12-21 and has the same sha256

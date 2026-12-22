@@ -1,0 +1,20 @@
+Execution test on made-up files. Only passed or failed is recorded.
+02_firm_panel.py finishes: passed
+sample rules keep exactly the planted firms (small and exiting firms dropped): passed
+panel balanced, 47 months per firm (August 2021 to June 2025): passed
+headcount equals the planted unique people per firm-month (duplicate positions counted once): passed
+firm exposure on 30 October 2022 equals the planted composition (Equation (2)): passed
+03_did.py static model finishes for the five outcomes of Table 3: passed
+planted effect inside the 95 percent interval (Employees): passed
+observation count equals firms times months: passed
+03_did.py event study finishes: passed
+event study has 45 coefficients (event time -15 to 30, -1 left out): passed
+mean of the post coefficients within 20 percent of the planted effect: passed
+panel used for the estimator test is unbalanced: passed
+within estimator equals dummy-variable OLS: coefficient: passed
+within estimator equals dummy-variable OLS: firm-clustered standard error: passed
+adjusted R-squared equals dummy-variable OLS: passed
+share column drops the firm-months with no low-seniority person, as Table 3's counts do: passed
+02 stops when a firm has two rows in firms.csv: passed
+03 stops when an event-study switch is given to the static model: passed
+switch --active: people who start in mid-month count under overlap and not under first-day: passed
