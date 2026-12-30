@@ -5,8 +5,8 @@
 | Study | Generative AI and Labor Market Outcomes: Evidence from the United Kingdom (the author's page lists it as Generative AI Exposure and Labour Market Outcomes: Evidence from the United Kingdom) |
 | Authors | Bouke Klein Teeselink, 2025 |
 | Version used | Working paper dated December 21, 2025. Listed at https://sites.google.com/view/boukekleinteeselink/working-papers, which links to SSRN |
-| Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 4 of 7: code written by the census project, not run on the author's data; marks "our code" and "occupation exposure built by us from public labels" |
+| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score after | 3 of 6: code written by the census project, not run on the author's data; marks "our code" and "occupation exposure built by us from public labels" |
 | Date | 17 and 18 December 2026 (searches, plan, code, checks); 21 December 2026 (second check, corrections, this report) |
 | Done by | Claude Opus 5.5 (searches, plan, code and checks) and Claude Opus 5.6 (second check, corrections, report), under the census project's improvement protocol |
 | Cost | 5.85 dollars at API list prices: 4.33 for the plan, code and checks of 18 December and 1.52 for the second check |
@@ -15,7 +15,7 @@
 The paper compares UK firms with more and less exposure to large language models, before and after November 2022. One
 standard deviation more exposure goes with 0.3 percent fewer employees (Table 3, Employees: -0.003, standard error
 0.002). The author published no code and no data. This work adds Python code from the raw records to Table 3, which
-moves the study from 3 to 4 of 7: code now exists, though it cannot be run without the vendor's licensed records.
+moves the study from 2 to 3 of 6: code now exists, though it cannot be run without the vendor's licensed records.
 
 ## 2. What the author published
 The paper only. Places searched on 17 December 2026:
